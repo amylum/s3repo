@@ -27,7 +27,7 @@ end
 
 # rubocop:disable Metrics/BlockLength
 Mercenary.program(:s3repo) do |p|
-  p.version S3Repo::VERSION
+  p.version Gem.loaded_specs['s3repo']&.version&.to_s || S3Repo::VERSION
   p.description 'Package management tool for Archlinux repos'
   p.syntax 's3repo <subcommand> [args]'
 

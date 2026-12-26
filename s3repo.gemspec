@@ -4,7 +4,7 @@ require 's3repo/version'
 
 Gem::Specification.new do |s|
   s.name        = 's3repo'
-  s.version     = S3Repo::VERSION
+  s.version     = ENV.fetch('GEM_VERSION', S3Repo::VERSION).delete_prefix("v")
 
   s.required_ruby_version = '>= 3.0'
 

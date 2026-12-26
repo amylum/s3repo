@@ -3,5 +3,5 @@
 ##
 # Define version
 module S3Repo
-  VERSION = '3.0.1'
+  VERSION = '0.0.0.dev'
 end
